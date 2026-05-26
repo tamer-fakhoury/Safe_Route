@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+!.env.example
+
+# Node / JS
+node_modules/
+.next/
+*.tsbuildinfo
+
+# Expo / RN
+.expo/
+*.jks
+*.keystore
+*.drawable
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Docker
+pgdata/
+redis-data/
+
+# OSRM (large map data)
+ops/osrm/*.osm.pbf
+ops/osrm/*.osrm
+ops/osrm/*.osrm-*
+ops/osrm/*.cell_*
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Logs
+*.log

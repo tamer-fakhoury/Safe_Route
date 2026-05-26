@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Safe-Route",
+    "slug": "saferoute",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "ios": { "supportsTablet": true, "infoPlist": { "NSLocationWhenInUseUsageDescription": "لتتبع موقع الباص" } },
+    "android": { "adaptiveIcon": {}, "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"] },
+    "plugins": [
+      "expo-router",
+      "expo-location",
+      "expo-secure-store"
+    ]
+  }
+}
